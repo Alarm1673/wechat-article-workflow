@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号写作工作流"
+  short_description: "围绕日常吐槽、科技消息与 AI 探索，完成查证、写稿、配图和引用来源整理"
+  default_prompt: "使用 $wechat-article-workflow，根据我给定的主题生成带配图、引用序号和文末来源的公众号 Markdown 文章。"
